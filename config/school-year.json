@@ -1,0 +1,42 @@
+{
+  "version": 1,
+  "label": "2026–2027",
+  "start": "2026-08-06",
+  "end": "2027-06-05",
+  "holidays": [
+    {
+      "start": "2026-10-12",
+      "end": "2026-10-16",
+      "fi": "Syysloma",
+      "en": "Autumn break"
+    },
+    {
+      "start": "2026-12-19",
+      "end": "2027-01-10",
+      "fi": "Joululoma",
+      "en": "Christmas break"
+    },
+    {
+      "start": "2027-03-01",
+      "end": "2027-03-05",
+      "fi": "Talviloma",
+      "en": "Winter break"
+    },
+    {
+      "start": "2027-03-25",
+      "end": "2027-03-29",
+      "fi": "Pääsiäisloma",
+      "en": "Easter break"
+    },
+    {
+      "start": "2027-05-06",
+      "end": "2027-05-06",
+      "fi": "Helatorstai",
+      "en": "Ascension Day"
+    }
+  ],
+  "extraSchoolDays": [
+    "2027-06-05"
+  ],
+  "source": "https://www.tampere.fi/koulutus/perusopetus/koulujen-loma-ajat"
+}
